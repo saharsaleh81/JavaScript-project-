@@ -1,1 +1,1 @@
-window.alert("Hello World!");
+var myName = "Sahar";
