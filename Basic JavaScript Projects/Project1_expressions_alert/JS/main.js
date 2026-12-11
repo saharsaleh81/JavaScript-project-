@@ -1,2 +1,2 @@
-var myName = "Sahar";
-window.alert(myName);
+var myText = "Sahar said, \"Hello World!\"";
+window.alert(myText);
