@@ -1,2 +1,1 @@
-var myText = "Sahar said, \"Hello World!\"";
-window.alert(myText);
+document.write("Hello " + "World!");
