@@ -16,3 +16,14 @@ function subtraction_Function() {
     // Display the result on the webpage
     document.getElementById("Subtraction").innerHTML = subtraction;
 }
+// Multiplication function
+function multiplication_Function() {
+    var multiplication = 5 * 10;
+    document.getElementById("Multiplication").innerHTML = multiplication;
+}
+
+// Division function
+function division_Function() {
+    var division = 20 / 5;
+    document.getElementById("Division").innerHTML = division;
+}
