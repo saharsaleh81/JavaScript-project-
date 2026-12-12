@@ -7,3 +7,12 @@ function addition_Function() {
     // Display the result on the webpage
     document.getElementById("Math").innerHTML = addition;
 }
+// This function performs a subtraction operation
+function subtraction_Function() {
+
+    // Subtract two numbers
+    var subtraction = 20 - 5;
+
+    // Display the result on the webpage
+    document.getElementById("Subtraction").innerHTML = subtraction;
+}
