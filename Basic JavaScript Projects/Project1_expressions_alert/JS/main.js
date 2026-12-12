@@ -1,5 +1,18 @@
-// Declare multiple variables to store personal information
-var firstName = "Sahar", lastName = "Saleh", age = 25, city = "Toronto";
+// Create two string variables
+var Sent1 = "This is the beginning of the string";
+var Sent2 = " and this is the end of the string";
 
-// Add two numbers together and display the result
-document.write(10 + 5);
+// Concatenate the two strings
+var fullSentence = Sent1 + Sent2;
+
+// Display the combined sentence
+document.write(fullSentence);
+
+// Display an alert message
+window.alert("Welcome to my JavaScript Project!");
+
+// Write a mathematical expression
+var result = 10 + 5;
+
+// Display the result
+document.write("<br>" + result);
