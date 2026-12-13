@@ -27,3 +27,10 @@ function division_Function() {
     var division = 20 / 5;
     document.getElementById("Division").innerHTML = division;
 }
+// Negation operator function
+function negation_Function() {
+    var number = 10;
+    var result = -number;
+
+    document.getElementById("Negation").innerHTML = result;
+}
