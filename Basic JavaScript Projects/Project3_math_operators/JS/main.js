@@ -19,9 +19,9 @@ function subtraction_Function() {
 // Multiplication function
 function multiplication_Function() {
     var multiplication = 5 * 10;
-    document.getElementById("Multiplication").innerHTML = multiplication;
+    document.getElementById("Multiplication").i
+        nnerHTML = multiplication;
 }
-
 // Division function
 function division_Function() {
     var division = 20 / 5;
@@ -33,4 +33,17 @@ function negation_Function() {
     var result = -number;
 
     document.getElementById("Negation").innerHTML = result;
+}
+// Increment function
+function increment_Function() {
+    var increment = 10;
+    increment++;
+    document.getElementById("Increment").innerHTML = increment;
+}
+
+// Decrement function
+function decrement_Function() {
+    var decrement = 10;
+    decrement--;
+    document.getElementById("Decrement").innerHTML = decrement;
 }
