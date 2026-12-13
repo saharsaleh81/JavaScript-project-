@@ -47,3 +47,8 @@ function decrement_Function() {
     decrement--;
     document.getElementById("Decrement").innerHTML = decrement;
 }
+// Math.random function
+function random_Function() {
+    var random = Math.random();
+    document.getElementById("Random").innerHTML = random;
+}
