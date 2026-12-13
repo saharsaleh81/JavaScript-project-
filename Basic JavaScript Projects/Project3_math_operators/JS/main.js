@@ -52,3 +52,8 @@ function random_Function() {
     var random = Math.random();
     document.getElementById("Random").innerHTML = random;
 }
+// Math Object Challenge
+function math_Function() {
+    var result = Math.sqrt(64);
+    document.getElementById("MathObject").innerHTML = result;
+}
