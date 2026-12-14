@@ -57,3 +57,8 @@ function math_Function() {
     var result = Math.sqrt(64);
     document.getElementById("MathObject").innerHTML = result;
 }
+// Modulus function
+function modulus_Function() {
+    var result = 10 % 3;
+    document.getElementById("Modulus").innerHTML = result;
+}
