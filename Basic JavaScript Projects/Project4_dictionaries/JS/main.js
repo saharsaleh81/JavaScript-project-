@@ -11,7 +11,6 @@ function dictionary_Function() {
 
     // Delete the Brand key from the dictionary
     delete Car.Brand;
-
     // Display the deleted value on the HTML page
     document.getElementById("Dictionary").innerHTML = Car.Brand;
 }
