@@ -1,4 +1,3 @@
-// Create a variable
-var car = "Toyota";
-// Display the data type using typeof
-document.write(typeof car);
+// Type Coercion Assignment
+
+document.write("10" + 5);
