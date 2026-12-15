@@ -1,6 +1,3 @@
-// Infinity Assignment
-
-document.getElementById("Infinity").innerHTML =
-    (1.7976931348623157E+308 * 2) +
-    "<br>" +
-    (-1.7976931348623157E+308 * 2);
+document.write(10 > 5);
+document.write("<br>");
+document.write(10 < 5);
