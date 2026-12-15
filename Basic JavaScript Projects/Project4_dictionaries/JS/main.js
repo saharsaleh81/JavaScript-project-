@@ -10,8 +10,10 @@ function dictionary_Function() {
     };
 
     // Delete the Brand key from the dictionary
+    delete Car.Brand;
+
+    // Display the results on the HTML page
     document.getElementById("Dictionary").innerHTML =
-    "Model: " + Car.Model + "<br>Deleted Brand: " + Car.Brand;
-    // Display the deleted value on the HTML page
-    document.getElementById("Dictionary").innerHTML = Car.Brand;
+        "Model: " + Car.Model +
+        "<br>Deleted Brand: " + Car.Brand;
 }
