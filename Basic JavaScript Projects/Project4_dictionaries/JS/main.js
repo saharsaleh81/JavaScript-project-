@@ -1,7 +1,7 @@
-// Create a dictionary using a JavaScript object
+// This function creates a JavaScript dictionary
 function dictionary_Function() {
 
-    // Dictionary with key-value pairs
+    // Create a dictionary with key-value pairs
     var Car = {
         Brand: "Toyota",
         Model: "Corolla",
@@ -9,6 +9,9 @@ function dictionary_Function() {
         Color: "Red"
     };
 
-    // Display a value from the dictionary
+    // Delete the Brand key from the dictionary
+    delete Car.Brand;
+
+    // Display the deleted value on the HTML page
     document.getElementById("Dictionary").innerHTML = Car.Brand;
 }
