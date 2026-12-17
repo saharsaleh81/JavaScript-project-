@@ -20,3 +20,15 @@ let student = new Person("Sara", 25);
 // Display the results
 console.log(student.name);
 console.log(student.age);
+// New Keyword Assignment
+function Student(name, age) {
+    this.name = name;
+    this.age = age;
+}
+
+function showStudent() {
+    let newStudent = new Student("Sara", 25);
+
+    document.getElementById("New_and_This").innerHTML =
+        newStudent.name + " is " + newStudent.age + " years old.";
+}
