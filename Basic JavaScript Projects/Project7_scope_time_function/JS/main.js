@@ -20,3 +20,15 @@ function errorFunction() {
 }
 
 errorFunction();
+// Method Assignment
+function showTime() {
+    let hour = new Date().getHours();
+
+    if (hour < 12) {
+        document.getElementById("message").innerHTML =
+            "Good Morning!";
+    } else {
+        document.getElementById("message").innerHTML =
+            "Good Afternoon!";
+    }
+}
