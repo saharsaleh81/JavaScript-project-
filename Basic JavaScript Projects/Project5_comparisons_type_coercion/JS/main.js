@@ -1,4 +1,7 @@
-console.log(10 === 10);
-console.log(10 === "5");
-console.log(10 === "10");
-console.log(10 === 5);
+// AND Operator
+console.log((5 > 2) && (10 > 4));  // true
+console.log((5 > 10) && (10 > 4)); // false
+
+// OR Operator
+console.log((5 > 10) || (10 > 4)); // true
+console.log((5 > 10) || (10 < 4)); // false
