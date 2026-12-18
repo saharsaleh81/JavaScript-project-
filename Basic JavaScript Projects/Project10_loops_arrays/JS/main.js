@@ -23,3 +23,5 @@ function constant_function() {
     document.getElementById("Constant").innerHTML =
         person.name + " is " + person.age + " years old.";
 }
+person.age = 26;
+person.city = "Toronto";
