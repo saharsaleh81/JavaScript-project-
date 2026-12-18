@@ -9,3 +9,8 @@ function Call_Loop() {
 
     document.getElementById("Loop").innerHTML = Digit;
 }
+function Show_Array() {
+    let fruits = ["Apple", "Banana", "Orange"];
+
+    document.getElementById("Array").innerHTML = fruits.join(", ");
+}
