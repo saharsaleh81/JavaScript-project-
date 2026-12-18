@@ -15,7 +15,9 @@ myFunction();
 function errorFunction() {
     let number1 = 10;
     let number2 = 20;
-
+// Debugging: I originally used number3 instead of number2.
+// This caused an error because number3 was not defined.
+// I fixed the error by using number2.
     console.log(number1 + number2);
 }
 
