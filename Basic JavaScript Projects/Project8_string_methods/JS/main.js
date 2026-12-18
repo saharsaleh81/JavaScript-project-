@@ -9,3 +9,8 @@ let sentence = "Welcome to JavaScript!";
 let slicedText = sentence.slice(11, 21);
 
 document.getElementById("sliceResult").innerHTML = slicedText;
+// Number Methods Assignment
+let number = 123;
+let text = number.toString();
+
+document.getElementById("numberResult").innerHTML = text;
