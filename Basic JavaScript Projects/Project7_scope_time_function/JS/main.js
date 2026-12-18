@@ -40,3 +40,13 @@ if (age >= 18) {
 } else {
     console.log("You are under 18.");
 }
+// Else Assignment
+function checkAge() {
+    let age = document.getElementById("ageInput").value;
+
+    if (age >= 18) {
+        document.getElementById("result").innerHTML = "You are an adult!";
+    } else {
+        document.getElementById("result").innerHTML = "You are under 18!";
+    }
+}
