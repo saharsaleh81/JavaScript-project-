@@ -14,3 +14,12 @@ function Show_Array() {
 
     document.getElementById("Array").innerHTML = fruits.join(", ");
 }
+const person = {
+    name: "Sara",
+    age: 25
+};
+
+function constant_function() {
+    document.getElementById("Constant").innerHTML =
+        person.name + " is " + person.age + " years old.";
+}
