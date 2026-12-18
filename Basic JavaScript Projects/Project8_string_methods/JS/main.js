@@ -14,3 +14,8 @@ let number = 123;
 let text = number.toString();
 
 document.getElementById("numberResult").innerHTML = text;
+// toPrecision() Method Assignment
+let myNumber = 123.456789;
+let preciseNumber = myNumber.toPrecision(4);
+
+document.getElementById("precisionResult").innerHTML = preciseNumber;
