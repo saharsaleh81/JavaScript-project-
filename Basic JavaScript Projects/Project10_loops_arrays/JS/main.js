@@ -18,10 +18,10 @@ const person = {
     name: "Sara",
     age: 25
 };
-
 function constant_function() {
     document.getElementById("Constant").innerHTML =
-        person.name + " is " + person.age + " years old.";
+        person.name + " is " + person.age +
+        " years old and lives in " + person.city;
 }
 person.age = 26;
 person.city = "Toronto";
