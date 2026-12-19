@@ -1,3 +1,8 @@
+// This project demonstrates JavaScript loops, arrays, and objects.
+// The while loop displays numbers from 1 to 10.
+// The array stores and displays a list of fruits.
+// The object stores student information and uses a method.
+// The for loops demonstrate break and continue statements.
 function Call_Loop() {
     let Digit = "";
     let X = 1;
@@ -9,7 +14,8 @@ function Call_Loop() {
 
     document.getElementById("Loop").innerHTML = Digit;
 }
-function Show_Array() {
+// This function displays the fruits stored in an array.
+function Show_Array(){
     let fruits = ["Apple", "Banana", "Orange"];
 
     document.getElementById("Array").innerHTML = fruits.join(", ");
@@ -25,6 +31,7 @@ function constant_function() {
 }
 person.age = 26;
 person.city = "Toronto";
+// Create a student object with properties and a method.
 let student = {
     name: "Sara",
     age: 26,
