@@ -25,3 +25,17 @@ function constant_function() {
 }
 person.age = 26;
 person.city = "Toronto";
+let student = {
+    name: "Sara",
+    age: 26,
+    city: "Toronto",
+    showInfo: function() {
+        return this.name + " is " + this.age +
+        " years old and lives in " + this.city;
+    }
+};
+
+function Show_Object() {
+    document.getElementById("Object").innerHTML =
+        student.showInfo();
+}
