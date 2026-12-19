@@ -71,28 +71,3 @@ function Continue_Example() {
 
     document.getElementById("Continue").innerHTML = result;
 }
-function Break_Example() {
-    let result = "";
-
-    for (let i = 1; i <= 10; i++) {
-        if (i === 6) {
-            break;
-        }
-        result += i + "<br>";
-    }
-
-    document.getElementById("Break").innerHTML = result;
-}
-
-function Continue_Example() {
-    let result = "";
-
-    for (let i = 1; i <= 10; i++) {
-        if (i === 6) {
-            continue;
-        }
-        result += i + "<br>";
-    }
-
-    document.getElementById("Continue").innerHTML = result;
-}
