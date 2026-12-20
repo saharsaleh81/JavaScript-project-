@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,37 +8,52 @@
     <link rel="stylesheet" href="pizza_CSS/pizaa.css">
 </head>
 <body>
-
     <h1>Welcome to Our Pizza Shop!</h1>
-    <h2>Order Your Pizza</h2>
+    <h2>Build Your Own Pizza</h2>
 
-    <label for="size">Choose Pizza Size:</label>
-    <select id="size">
-        <option value="10">Small - $10</option>
-        <option value="15">Medium - $15</option>
-        <option value="20">Large - $20</option>
-    </select>
+    <div id="menuBG">
+        <div id="frmMenu">
 
-    <h3>Choose Your Toppings:</h3>
+            <div class="menu-section">
+                <h3>Size</h3>
+                <label><input type="radio" name="size" value="6"> Personal Pizza</label>
+                <label><input type="radio" name="size" value="8" checked> Small Pizza</label>
+                <label><input type="radio" name="size" value="10"> Medium Pizza</label>
+                <label><input type="radio" name="size" value="14"> Large Pizza</label>
+                <label><input type="radio" name="size" value="16"> Extra Large Pizza</label>
+            </div>
 
-    <label>
-        <input type="checkbox" value="2" class="topping">
-        Pepperoni - $2
-    </label><br>
+            <div class="menu-section">
+                <h3>Vegetables</h3>
+                <label><input type="checkbox" class="vegetable" value="Mushrooms"> Mushrooms</label>
+                <label><input type="checkbox" class="vegetable" value="Onions"> Onions</label>
+                <label><input type="checkbox" class="vegetable" value="Tomatoes"> Tomatoes</label>
+                <label><input type="checkbox" class="vegetable" value="Olives"> Olives</label>
+                <label><input type="checkbox" class="vegetable" value="Green Peppers"> Green Peppers</label>
+            </div>
 
-    <label>
-        <input type="checkbox" value="2" class="topping">
-        Mushrooms - $2
-    </label><br>
+            <div class="menu-section">
+                <h3>Meats</h3>
+                <label><input type="checkbox" class="meat" value="Pepperoni"> Pepperoni</label>
+                <label><input type="checkbox" class="meat" value="Sausage"> Sausage</label>
+                <label><input type="checkbox" class="meat" value="Canadian Bacon"> Canadian Bacon</label>
+                <label><input type="checkbox" class="meat" value="Ground Beef"> Ground Beef</label>
+                <label><input type="checkbox" class="meat" value="Anchovy"> Anchovy</label>
+                <label><input type="checkbox" class="meat" value="Chicken"> Chicken</label>
+                <label><input type="checkbox" class="meat" value="Salami"> Salami</label>
+            </div>
 
-    <label>
-        <input type="checkbox" value="2" class="topping">
-        Extra Cheese - $2
-    </label><br><br>
+        </div>
 
-    <button id="order">Calculate Total</button>
+        <button id="btnOrder" type="button">Place Order</button>
 
-    <h2 id="total">Total: $0</h2>
+        <div id="cart">
+            <h3>You Ordered:</h3>
+            <div id="showText">No order yet.</div>
+            <h3>Total:</h3>
+            <div id="totalPrice">$0.00</div>
+        </div>
+    </div>
 
     <script src="pizza_javascript/pizza.js"></script>
 </body>
