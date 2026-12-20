@@ -12,7 +12,38 @@
 				<input type="button" class="button" value="Get Content" id="btn_content" onclick="getContent();"/>
 			</div>
 		<script type="text/javascript">
-			
+		// This function loads content from another HTML file using AJAX.
+function getContent() {
+
+    // Create a new XMLHttpRequest object.
+    var xhr = new XMLHttpRequest();
+
+    // Check when the server response changes.
+    xhr.onreadystatechange = function() {
+
+        // Make sure the request has finished.
+        if (xhr.readyState === 4) {
+
+            // Check if the request was successful.
+            if (xhr.status === 200) {
+
+                // Display the new content on the page.
+                document.getElementById("content").innerHTML = xhr.responseText;
+
+            } else {
+
+                // Show an error if the content cannot be loaded.
+                alert("Error loading content.");
+            }
+        }
+    };
+
+    // Request the content.html file.
+    xhr.open("GET", "content.html", true);
+
+    // Send the AJAX request.
+    xhr.send();
+}	
 		</script>
     </body>
 </html>
