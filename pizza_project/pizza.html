@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Menu</title>
+    <link rel="stylesheet" href="pizza_CSS/pizaa.css">
+</head>
+<body>
+
+    <h1>Welcome to Our Pizza Shop!</h1>
+    <h2>Order Your Pizza</h2>
+
+    <label for="size">Choose Pizza Size:</label>
+    <select id="size">
+        <option value="10">Small - $10</option>
+        <option value="15">Medium - $15</option>
+        <option value="20">Large - $20</option>
+    </select>
+
+    <h3>Choose Your Toppings:</h3>
+
+    <label>
+        <input type="checkbox" value="2" class="topping">
+        Pepperoni - $2
+    </label><br>
+
+    <label>
+        <input type="checkbox" value="2" class="topping">
+        Mushrooms - $2
+    </label><br>
+
+    <label>
+        <input type="checkbox" value="2" class="topping">
+        Extra Cheese - $2
+    </label><br><br>
+
+    <button id="order">Calculate Total</button>
+
+    <h2 id="total">Total: $0</h2>
+
+    <script src="pizza_javascript/pizza.js"></script>
+</body>
+</html>
