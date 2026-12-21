@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery Assignment</title>
+
+    <!-- Load the jQuery library -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <!-- Page heading -->
+    <h1>Welcome to My jQuery Project</h1>
+
+    <!-- This paragraph will hide and show -->
+    <p id="message">Hello! This is my jQuery assignment.</p>
+
+    <!-- Button used to trigger a jQuery event -->
+    <button id="toggleButton">Hide / Show Message</button>
+
+    <script>
+        // Wait until the HTML page is ready
+        $(document).ready(function() {
+
+            // Click event for the button
+            $("#toggleButton").click(function() {
+
+                // jQuery effect: hide or show the paragraph
+                $("#message").toggle(500);
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>
