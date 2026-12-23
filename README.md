@@ -1,19 +1,54 @@
 # JavaScript Projects
 
-This repository contains my JavaScript projects and assignments completed during my Tech Academy course.
+This repository contains the projects and assignments I completed during my JavaScript course at The Tech Academy.
 
-## About This Repository
+## Projects
 
-I created this repository to store and organize my JavaScript coding projects.
+- Pizza Menu
+- Calculator
+- JavaScript Portfolio Website
+- Basic JavaScript Projects
+- JavaScript Functions
+- AJAX
+- jQuery
 
-Throughout this course, I will upload my assignments, coding exercises, and challenges to demonstrate my progress and improve my programming skills.
+## Pizza Menu
+
+An interactive pizza ordering menu that allows users to select toppings and calculates the total price.
+
+## Calculator
+
+A web-based calculator that performs addition, subtraction, multiplication, and division.
+
+## JavaScript Portfolio Website
+
+A personal portfolio website featuring an interactive slideshow, navigation menu, contact form, and GitHub profile link.
+
+## Basic JavaScript Projects
+
+Coding exercises covering variables, expressions, operators, loops, and conditional statements.
+
+## JavaScript Functions
+
+Exercises demonstrating how to create and use JavaScript functions.
+
+## AJAX
+
+A project demonstrating how to load data without refreshing the entire webpage.
+
+## jQuery
+
+Exercises using jQuery to create interactive webpage elements.
 
 ## Technologies Used
 
-- JavaScript
 - HTML
 - CSS
+- JavaScript
+- AJAX
+- jQuery
+- GitHub
 
-## Course
+## Author
 
-Tech Academy - JavaScript
+Sahar Saleh
